@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrea Perez · Departamentos en Guadalajara | Asesora Grupo Casillas</title>
+<meta name="claude:search" content="Sitio web personal de una asesora inmobiliaria con desarrollos de departamentos en preventa en Guadalajara y Tonalá. El visitante filtra desarrollos, ve galerías, descarga brochures y contacta por WhatsApp o formulario. Diseño naranja y carbón con tipografía condensada; landing de bienes raíces.">
+<meta name="description" content="Andrea Perez, asesora de Grupo Casillas. Departamentos en preventa en Guadalajara y Tonalá: Alcalde Mil, Ávila & León, Argentina 824, Punta Patria, Punta Norte y Altos del Parque. Infonavit, Fovissste y crédito bancario.">
+<meta property="og:title" content="Andrea Perez · Departamentos en Guadalajara">
+<meta property="og:description" content="Preventas de Grupo Casillas con acompañamiento de principio a fin. Escríbeme por WhatsApp.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F28C1E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&display=swap" rel="stylesheet">
+<!-- Meta Pixel: pega aquí el código del pixel cuando esté listo (fbq) -->
+<style>
+:root{
+  --bg:#FBF6EE; --paper:#FFFFFF; --ink:#1F1F1F; --muted:#6A655D; --line:#E7DFD2;
+  --orange:#F28C1E; --orange-d:#D9730A; --amber:#F7B54A; --char:#262626; --char-2:#323232;
+  --wa:#1FAF54;
+  --display:'Oswald',Impact,sans-serif; --body:'Manrope',system-ui,sans-serif; --accent:'Fraunces',Georgia,serif;
+  --r:18px; --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.01em;line-height:1.05;font-weight:700}
+em.acc{font-family:var(--accent);font-style:italic;text-transform:none;font-weight:500;color:var(--orange);letter-spacing:0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-d)}
+.eyebrow:before{content:"";width:22px;height:2px;background:var(--orange)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s,box-shadow .15s;font-family:var(--body)}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 8px 22px rgba(31,175,84,.28)}
+.btn-wa:hover{background:#18994a}
+.btn-or{background:var(--orange);color:#fff;box-shadow:0 8px 22px rgba(242,140,30,.3)}
+.btn-or:hover{background:var(--orange-d)}
+.btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.btn-sm{padding:10px 16px;font-size:14px}
+.ico{width:20px;height:20px;flex:none}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(251,246,238,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:40px;height:40px}
+.brand b{font-family:var(--display);font-size:21px;text-transform:uppercase;letter-spacing:.02em;display:block;line-height:1}
+.brand small{font-size:11.5px;color:var(--muted);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.nav ul{display:flex;gap:26px;list-style:none}
+.nav ul a{text-decoration:none;font-weight:600;font-size:14.5px}
+.nav ul a:hover{color:var(--orange-d)}
+@media(max-width:920px){.nav ul{display:none}.nav .btn span.lg{display:none}}
+
+/* hero */
+.hero{padding:56px 0 40px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(42px,6.4vw,78px);margin:18px 0 20px}
+.hero p.lead{font-size:18px;color:#3d3a35;max-width:540px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 34px}
+.stats{display:flex;gap:0;border-top:1px solid var(--line);padding-top:22px;flex-wrap:wrap}
+.stat{padding-right:28px;margin-right:28px;border-right:1px solid var(--line)}
+.stat:last-child{border:0}
+.stat b{font-family:var(--display);font-size:34px;display:block;line-height:1;color:var(--ink)}
+.stat span{font-size:13px;color:var(--muted);font-weight:600}
+.portrait{position:relative}
+.portrait .frame{position:absolute;inset:26px -18px -18px 26px;border:2px solid var(--ink);border-radius:var(--r)}
+.portrait .blk{position:absolute;left:-22px;top:-22px;width:46%;height:42%;background:var(--amber);border-radius:var(--r);z-index:0}
+.portrait img{position:relative;z-index:1;height:auto;border-radius:var(--r);aspect-ratio:4/4.6;object-fit:cover;object-position:top;width:100%}
+.portrait .tag{position:absolute;z-index:2;left:-10px;bottom:26px;background:var(--char);color:#fff;padding:14px 18px;border-radius:14px;box-shadow:0 14px 30px rgba(0,0,0,.2)}
+.portrait .tag b{display:block;font-family:var(--display);text-transform:uppercase;font-size:18px;letter-spacing:.02em}
+.portrait .tag span{font-size:12.5px;color:#d9d4cb}
+.portrait .tag i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3ddc7a;margin-right:6px}
+@media(max-width:560px){.stat{padding-right:16px;margin-right:16px}.stat b{font-size:26px}}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.portrait{max-width:420px;margin:10px auto 0}.hero{padding-top:34px}}
+
+/* finder */
+.finder{background:var(--char);color:#fff;border-radius:22px;padding:26px;margin-top:8px;display:grid;grid-template-columns:auto 1fr 1fr 1fr auto;gap:14px;align-items:end}
+.finder h3{font-size:22px;line-height:1.1;max-width:180px}
+.finder h3 em{color:var(--amber)}
+.finder label{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#bdb6aa;display:block;margin-bottom:6px}
+.finder select{width:100%;padding:13px 14px;border-radius:12px;border:1px solid #444;background:var(--char-2);color:#fff;font:600 15px var(--body);appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23F7B54A' stroke-width='2' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
+@media(max-width:900px){.finder{grid-template-columns:1fr 1fr}.finder h3{grid-column:1/-1;max-width:none}.finder .btn{grid-column:1/-1}}
+@media(max-width:520px){.finder{grid-template-columns:1fr}}
+
+section{padding:84px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:34px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(34px,4.6vw,54px);margin-top:12px}
+.sec-head p{color:var(--muted);max-width:420px}
+
+/* filtros + cards */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.filters button{border:1.5px solid var(--line);background:var(--paper);padding:10px 16px;border-radius:999px;font:700 14px var(--body);cursor:pointer;color:var(--ink)}
+.filters button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:24px}
+@media(max-width:400px){.grid{grid-template-columns:1fr}}
+.card{background:var(--paper);border-radius:22px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 18px 40px rgba(31,31,31,.09);transform:translateY(-3px)}
+.gal{position:relative;aspect-ratio:16/11;background:#eee;overflow:hidden}
+.gal .track{position:absolute;inset:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.gal .track::-webkit-scrollbar{display:none}
+.gal img{flex:0 0 100%;width:100%;height:100%;min-width:0;object-fit:cover;scroll-snap-align:start}
+.gal .st{position:absolute;top:14px;left:14px;background:var(--orange);color:#fff;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:6px 11px;border-radius:999px}
+.gal .st.dark{background:var(--char)}
+.gal .dots{position:absolute;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:6px}
+.gal .dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.55)}
+.gal .dots i.on{background:#fff;width:18px;border-radius:4px}
+.gal .arr{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.9);cursor:pointer;font-size:18px;display:grid;place-items:center;opacity:0;transition:opacity .2s}
+.gal:hover .arr{opacity:1}
+.gal .arr.l{left:10px}.gal .arr.r{right:10px}
+.cbody{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.loc{font-size:13px;font-weight:700;color:var(--orange-d);display:flex;gap:6px;align-items:center}
+.card h3{font-size:30px;margin:6px 0 8px}
+.card p.d{color:#4a463f;font-size:15px}
+.specs{display:grid;grid-template-columns:repeat(3,1fr);margin:16px 0;border:1px solid var(--line);border-radius:14px}
+.specs div{padding:10px 12px;border-right:1px solid var(--line)}
+.specs div:last-child{border:0}
+.specs b{display:block;font-family:var(--display);font-size:18px;line-height:1.1}
+.specs span{font-size:11.5px;color:var(--muted);font-weight:600}
+.am{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.am span{font-size:12.5px;font-weight:600;background:#FFF3E3;color:#8a4a07;padding:5px 10px;border-radius:999px}
+.cacts{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cacts .btn{padding:12px 10px;font-size:14px}
+.cacts .btn-wa{grid-column:1/-1}
+.note{font-size:12.5px;color:var(--muted);margin-top:18px}
+
+/* creditos */
+.dark{background:var(--char);color:#fff}
+.dark .sec-head p{color:#bdb6aa}
+.dark .eyebrow{color:var(--amber)}
+.dark .eyebrow:before{background:var(--amber)}
+.cred{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cred .c{background:var(--char-2);border:1px solid #3d3d3d;border-radius:20px;padding:26px}
+.cred .c .n{font-family:var(--display);font-size:15px;color:var(--amber);letter-spacing:.1em}
+.cred .c h3{font-size:26px;margin:10px 0 10px}
+.cred .c p{color:#cfc9bf;font-size:14.5px}
+.cred .c.hl{background:var(--orange);border-color:var(--orange)}
+.cred .c.hl p{color:#fff}.cred .c.hl .n{color:#fff}
+.banks{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:#bdb6aa;font-size:14px}
+.banks b{background:#fff;color:var(--ink);padding:8px 14px;border-radius:10px;font-size:14px}
+@media(max-width:960px){.cred{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.cred{grid-template-columns:1fr}}
+.callout{margin-top:34px;display:flex;justify-content:space-between;align-items:center;gap:20px;background:var(--amber);color:var(--ink);border-radius:20px;padding:26px 28px;flex-wrap:wrap}
+.callout h3{font-size:28px}
+.callout h3 small{display:block;font-family:var(--body);text-transform:none;font-size:15px;font-weight:600;letter-spacing:0;margin-top:6px}
+
+/* proceso */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px;position:relative}
+.step:before{counter-increment:s;content:"0" counter(s);font-family:var(--display);font-size:44px;color:var(--orange);line-height:1}
+.step h3{font-size:22px;margin:14px 0 8px}
+.step p{color:#4a463f;font-size:15px}
+@media(max-width:960px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* sobre mi */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.about img{border-radius:22px;aspect-ratio:1/1.05;object-fit:cover;object-position:top}
+.about h2{font-size:clamp(34px,4.4vw,52px);margin:14px 0 18px}
+.about p{color:#3d3a35;margin-bottom:14px;font-size:16.5px}
+.vals{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0}
+.vals div{border-left:3px solid var(--orange);padding:4px 0 4px 14px}
+.vals b{display:block;font-size:15.5px}
+.vals span{font-size:14px;color:var(--muted)}
+.sign{font-family:var(--accent);font-style:italic;font-size:30px;color:var(--orange-d)}
+@media(max-width:900px){.about{grid-template-columns:1fr}.about img{max-width:420px}}
+
+/* gc trust */
+.trust{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:46px 0}
+.trust .row{display:grid;grid-template-columns:1.3fr repeat(4,1fr);gap:20px;align-items:center}
+.trust h3{font-size:24px}
+.trust h3 small{display:block;font-family:var(--body);text-transform:none;font-size:14px;color:var(--muted);font-weight:600;letter-spacing:0;margin-top:6px}
+.trust .k b{font-family:var(--display);font-size:42px;color:var(--orange);display:block;line-height:1}
+.trust .k span{font-size:13px;font-weight:600;color:var(--muted)}
+@media(max-width:900px){.trust .row{grid-template-columns:1fr 1fr}.trust h3{grid-column:1/-1}}
+
+/* faq */
+.faq{max-width:860px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-weight:700;font-size:17.5px;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-family:var(--display);font-size:26px;color:var(--orange);line-height:1}
+details[open] summary:after{content:"–"}
+details p{margin-top:10px;color:#4a463f}
+
+/* contacto */
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}
+.ways{display:grid;gap:12px;margin:26px 0}
+.way{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.way small{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.way b{font-size:16.5px;word-break:break-all}
+.way button{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;font:700 13px var(--body);cursor:pointer;flex:none}
+.hours{display:flex;gap:10px;align-items:center;font-weight:600;color:#3d3a35}
+.hours i{width:9px;height:9px;border-radius:50%;background:#3ddc7a}
+form{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:30px}
+form h3{font-size:28px;margin-bottom:6px}
+form .sub{color:var(--muted);font-size:14.5px;margin-bottom:20px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}
+.seg input{position:absolute;opacity:0}
+.seg label{border:1.5px solid var(--line);border-radius:12px;padding:12px 10px;text-align:center;font-weight:700;font-size:14px;cursor:pointer}
+.seg input:checked+label{background:var(--ink);color:#fff;border-color:var(--ink)}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fld{margin-bottom:12px}
+.fld label{display:block;font-size:12.5px;font-weight:700;margin-bottom:6px;color:#3d3a35}
+.fld input,.fld select,.fld textarea{width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;font:500 15px var(--body);background:#fff;color:var(--ink)}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--orange)}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:#4a463f;margin:6px 0 18px}
+.consent input{margin-top:3px;accent-color:var(--orange);width:17px;height:17px;flex:none}
+form .btn{width:100%}
+form .hint{font-size:12.5px;color:var(--muted);text-align:center;margin-top:10px}
+@media(max-width:900px){.contact{grid-template-columns:1fr}}
+@media(max-width:520px){.f2,.seg{grid-template-columns:1fr}}
+
+footer{background:#191919;color:#cfc9bf;padding:56px 0 110px;font-size:14px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}
+footer h4{color:#fff;font-family:var(--display);text-transform:uppercase;font-size:16px;letter-spacing:.06em;margin-bottom:12px}
+footer a{color:#cfc9bf;text-decoration:none;display:block;margin-bottom:6px}
+footer a:hover{color:var(--amber)}
+.legal{border-top:1px solid #333;margin-top:34px;padding-top:20px;font-size:12.5px;color:#8f897f}
+@media(max-width:760px){.fgrid{grid-template-columns:1fr}}
+
+/* flotantes */
+.fab{position:fixed;right:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 28px rgba(0,0,0,.25);text-decoration:none}
+.fab svg{width:32px;height:32px}
+.fab:after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--wa);animation:p 2.2s infinite;opacity:0}
+@keyframes p{0%{transform:scale(.85);opacity:.7}100%{transform:scale(1.25);opacity:0}}
+.mbar{display:none}
+@media(max-width:700px){
+  .fab{display:none}
+  .mbar{display:grid;grid-template-columns:1fr 1.4fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,246,238,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line)}
+  .mbar .btn{padding:13px 10px;font-size:14.5px}
+}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;transition:.25s;z-index:80;pointer-events:none}
+.toast.on{opacity:1;transform:translateX(-50%)}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35zM12.04 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.04c0-5.22 4.25-9.47 9.48-9.47 2.53 0 4.91.99 6.7 2.78a9.4 9.4 0 0 1 2.77 6.7c0 5.22-4.25 9.47-9.47 9.47zm8.06-17.53A11.33 11.33 0 0 0 12.04.63C5.76.63.65 5.74.65 12.02c0 2.01.52 3.97 1.52 5.7L.55 23.62l6.04-1.58a11.37 11.37 0 0 0 5.44 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.33-8.05z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a href="#inicio" class="brand" aria-label="Andrea Perez, inicio">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="14" width="13" height="22" fill="#F7B54A"/><path d="M5 38h38M12 38V8h12v30M24 38V18l9-6 9 6v20" fill="none" stroke="#1F1F1F" stroke-width="2.2" stroke-linejoin="round"/></svg>
+      <span><b>Andrea Perez</b><small>Asesora · Grupo Casillas</small></span>
+    </a>
+    <ul>
+      <li><a href="#desarrollos">Desarrollos</a></li>
+      <li><a href="#creditos">Créditos</a></li>
+      <li><a href="#proceso">Proceso</a></li>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a class="btn btn-wa btn-sm" data-wa="Hola Andrea, vi tu página y quiero información de departamentos." href="#"><svg class="ico"><use href="#wa"/></svg><span class="lg">331 250 2519</span><span class="sm-only" hidden>WhatsApp</span></a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Preventas Grupo Casillas · Guadalajara y Tonalá</span>
+        <h1>Tu depa en Guadalajara, <em class="acc">sin complicarte.</em></h1>
+        <p class="lead">Soy Andrea, asesora de Grupo Casillas. Te ayudo a elegir el desarrollo que va contigo, a usar tu Infonavit, Fovissste o crédito bancario, y te acompaño hasta que tengas las llaves en la mano.</p>
+        <div class="ctas">
+          <a class="btn btn-wa" data-wa="Hola Andrea, quiero conocer los departamentos disponibles." href="#"><svg class="ico"><use href="#wa"/></svg>Escríbeme por WhatsApp</a>
+          <a class="btn btn-ghost" href="#desarrollos">Ver desarrollos</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>6</b><span>desarrollos activos</span></div>
+          <div class="stat"><b>34 m²</b><span>desde, estudios</span></div>
+          <div class="stat"><b>8–21 h</b><span>todos los días</span></div>
+        </div>
+      </div>
+      <div class="portrait">
+        <div class="blk"></div><div class="frame"></div>
+        <img src="img/andrea.jpg" alt="Andrea Perez, asesora inmobiliaria de Grupo Casillas" width="900" height="1003">
+        <div class="tag"><b>Andrea Perez</b><span><i></i>Facilitadora de Grupo Casillas</span></div>
+      </div>
+    </div>
+
+    <form class="finder" id="finder" onsubmit="return false">
+      <h3>¿Qué <em class="acc">buscas?</em></h3>
+      <div><label for="fq1">Lo quiero para</label>
+        <select id="fq1"><option>Vivir</option><option>Invertir / rentar</option><option>Mi primer depa</option></select></div>
+      <div><label for="fq2">Recámaras</label>
+        <select id="fq2"><option>Me da igual</option><option>Estudio / 1 recámara</option><option>2 recámaras</option><option>3 recámaras</option></select></div>
+      <div><label for="fq3">Pago con</label>
+        <select id="fq3"><option>Infonavit</option><option>Fovissste</option><option>Crédito bancario</option><option>Contado</option><option>Aún no sé</option></select></div>
+      <button class="btn btn-or" id="finderBtn" type="button"><svg class="ico"><use href="#wa"/></svg>Buscar por WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section id="desarrollos" style="padding-top:60px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">Desarrollos</span><h2>Encuentra tu <em class="acc">lugar</em></h2></div>
+      <p>Seis proyectos de Grupo Casillas en zonas bien conectadas. Pídeme precios, disponibilidad y el brochure del que te guste.</p>
+    </div>
+    <div class="filters" id="filters">
+      <button class="on" data-f="all">Todos</button>
+      <button data-f="preventa">Preventa</button>
+      <button data-f="2027">Entrega 2027</button>
+      <button data-f="ultimas">Últimas unidades</button>
+      <button data-f="3rec">3 recámaras</button>
+      <button data-f="inversion">Para invertir</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="note">Imágenes de carácter ilustrativo; el proyecto final puede variar. Precios, disponibilidad y fechas de entrega sujetos a cambio sin previo aviso. Consulta condiciones vigentes conmigo.</p>
+  </div>
+</section>
+
+<section id="creditos" class="dark">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">Créditos</span><h2>Tu crédito, <em class="acc" style="color:var(--amber)">bien aprovechado</em></h2></div>
+      <p>Revisamos juntos cuánto te alcanza y qué combinación te conviene. Sin letras chiquitas.</p>
+    </div>
+    <div class="cred">
+      <div class="c hl"><span class="n">01</span><h3>Infonavit</h3><p>Calculamos tu monto con tu precalificación y vemos si te conviene sumar tu subcuenta o un Cofinavit.</p></div>
+      <div class="c"><span class="n">02</span><h3>Fovissste</h3><p>Si trabajas para el gobierno, te ayudo con el trámite y los tiempos para apartar a tiempo.</p></div>
+      <div class="c"><span class="n">03</span><h3>Bancario</h3><p>Comparamos opciones de los principales bancos para elegir tasa, plazo y mensualidad.</p></div>
+      <div class="c"><span class="n">04</span><h3>Contado / inversión</h3><p>Preventa = mejor precio de entrada. Te comparto números de plusvalía y renta por zona.</p></div>
+    </div>
+    <div class="banks">Trabajamos con: <b>Infonavit</b><b>Fovissste</b><b>Banamex</b><b>Scotiabank</b><b>BBVA</b><b>Banorte</b></div>
+    <div class="callout">
+      <h3>¿Cotizas en el Infonavit?<small>Mándame tu NSS por WhatsApp y te digo cuánto te alcanza.</small></h3>
+      <a class="btn btn-wa" data-wa="Hola Andrea, cotizo en el Infonavit y quiero saber cuánto me alcanza." href="#"><svg class="ico"><use href="#wa"/></svg>Quiero saber cuánto me alcanza</a>
+    </div>
+  </div>
+</section>
+
+<section id="proceso">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">Cómo trabajamos</span><h2>De la plática <em class="acc">a las llaves</em></h2></div>
+      <p>Así se siente entregar: te acompaño en cada paso, no solo en la venta.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Platicamos</h3><p>Me cuentas qué buscas, tu zona y tu presupuesto. Por WhatsApp o en persona.</p></div>
+      <div class="step"><h3>Números claros</h3><p>Revisamos tu crédito, enganche y mensualidades. Sabes exactamente cuánto pagas.</p></div>
+      <div class="step"><h3>Visita y apartado</h3><p>Conoces el desarrollo y el departamento modelo. Apartas tu unidad con la desarrolladora.</p></div>
+      <div class="step"><h3>Escrituras y entrega</h3><p>Te acompaño en firma, avance de obra y entrega de llaves.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap row">
+    <h3>Respaldo Grupo Casillas<small>Desarrolladora 100% tapatía, fundada en 2003.</small></h3>
+    <div class="k"><b>23+</b><span>años de experiencia</span></div>
+    <div class="k"><b>5,638</b><span>viviendas entregadas</span></div>
+    <div class="k"><b>34</b><span>desarrollos realizados</span></div>
+    <div class="k"><b>4</b><span>desarrollos en preventa</span></div>
+  </div>
+</div>
+
+<section id="sobre-mi">
+  <div class="wrap about">
+    <img src="img/andrea.jpg" alt="Andrea Perez" loading="lazy">
+    <div>
+      <span class="eyebrow">Sobre mí</span>
+      <h2>Hola, soy <em class="acc">Andrea</em></h2>
+      <p>Soy asesora inmobiliaria y facilitadora de Grupo Casillas. Conozco cada proyecto a detalle: ubicación, prototipos, amenidades y tiempos de entrega, para recomendarte el que de verdad te conviene.</p>
+      <p>Mi trabajo es que compres con tranquilidad: números claros, cero presión y acompañamiento hasta que tengas tus llaves.</p>
+      <div class="vals">
+        <div><b>Conozco los proyectos</b><span>Visito obra y modelos constantemente.</span></div>
+        <div><b>Honestidad</b><span>Si no te conviene, te lo digo.</span></div>
+        <div><b>Créditos resueltos</b><span>Infonavit, Fovissste y bancario.</span></div>
+        <div><b>Siempre disponible</b><span>Todos los días de 8 a 21 h.</span></div>
+      </div>
+      <span class="sign">Andrea Perez</span>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Preguntas frecuentes</span><h2>Lo que <em class="acc">más me preguntan</em></h2></div></div>
+    <div class="faq">
+      <details><summary>¿Puedo comprar con mi Infonavit?</summary><p>Sí. Revisamos tu precalificación y te digo en qué desarrollos y prototipos te alcanza, y si te conviene sumar un crédito bancario o Cofinavit.</p></details>
+      <details><summary>¿Cuánto necesito para apartar?</summary><p>El monto de apartado y enganche cambia según el desarrollo y la promoción vigente. Escríbeme y te paso la corrida financiera del depa que te interese.</p></details>
+      <details><summary>¿Qué conviene más: preventa o entrega inmediata?</summary><p>La preventa suele tener mejor precio de entrada y más opciones de unidad; la entrega inmediata te permite habitar o rentar ya. Te ayudo a comparar según tu objetivo.</p></details>
+      <details><summary>¿Cobras algo por asesorarte?</summary><p>No. Mi asesoría no tiene costo para ti.</p></details>
+      <details><summary>¿Puedo visitar el desarrollo o el depa modelo?</summary><p>Claro. Agendamos tu visita el día y hora que te acomode, incluso fines de semana.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" style="padding-top:40px">
+  <div class="wrap contact">
+    <div>
+      <span class="eyebrow">Contacto</span>
+      <h2 style="font-size:clamp(34px,4.4vw,52px);margin:12px 0 10px">Hablemos de <em class="acc">tu depa</em></h2>
+      <p style="color:var(--muted)">La forma más rápida es WhatsApp. Te contesto el mismo día.</p>
+      <div class="ways">
+        <div class="way"><div><small>WhatsApp</small><b>33 1250 2519</b></div><a class="btn btn-wa btn-sm" data-wa="Hola Andrea, quiero información." href="#"><svg class="ico"><use href="#wa"/></svg>Abrir</a></div>
+        <div class="way"><div><small>Correo</small><b>andrea.perez@asesorescasillas.com</b></div><button type="button" data-copy="andrea.perez@asesorescasillas.com">Copiar</button></div>
+        <div class="way"><div><small>Instagram</small><b>@andr.eapgc1</b></div><a class="btn btn-ghost btn-sm" href="https://www.instagram.com/andr.eapgc1/" target="_blank" rel="noopener">Ver</a></div>
+      </div>
+      <p class="hours"><i></i>Atiendo todos los días de 8:00 a 21:00 h</p>
+    </div>
+
+    <form id="leadForm" novalidate>
+      <h3>Déjame tus datos</h3>
+      <p class="sub">Te escribo con información, precios y disponibilidad.</p>
+      <div class="seg">
+        <input type="radio" name="int" id="i1" value="Vivir" checked><label for="i1">Para vivir</label>
+        <input type="radio" name="int" id="i2" value="Invertir"><label for="i2">Para invertir</label>
+        <input type="radio" name="int" id="i3" value="Usar mi crédito"><label for="i3">Usar mi crédito</label>
+      </div>
+      <div class="fld"><label for="nm">Nombre*</label><input id="nm" required autocomplete="name"></div>
+      <div class="f2">
+        <div class="fld"><label for="tel">WhatsApp*</label><input id="tel" type="tel" required inputmode="tel" autocomplete="tel" placeholder="10 dígitos"></div>
+        <div class="fld"><label for="em">Correo</label><input id="em" type="email" autocomplete="email"></div>
+      </div>
+      <div class="f2">
+        <div class="fld"><label for="dev">Desarrollo</label><select id="dev"><option>Aún no sé / varios</option></select></div>
+        <div class="fld"><label for="cr">Forma de pago</label><select id="cr"><option>Infonavit</option><option>Fovissste</option><option>Crédito bancario</option><option>Contado</option><option>Aún no sé</option></select></div>
+      </div>
+      <div class="fld"><label for="msg">Mensaje (opcional)</label><textarea id="msg" rows="3"></textarea></div>
+      <label class="consent"><input type="checkbox" id="ok" required><span>Acepto el <a href="privacidad.html" target="_blank">Aviso de Privacidad</a> y que Andrea Perez me contacte para dar seguimiento a mi solicitud.</span></label>
+      <button class="btn btn-wa" type="submit"><svg class="ico"><use href="#wa"/></svg>Enviar por WhatsApp</button>
+      <p class="hint">Al enviar se abre WhatsApp con tu mensaje listo.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>Andrea Perez</h4>
+        <p>Asesora inmobiliaria · Facilitadora de Grupo Casillas. Departamentos en preventa y entrega en Guadalajara y Tonalá.</p>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <a href="#" data-wa="Hola Andrea, quiero información.">WhatsApp 33 1250 2519</a>
+        <a href="mailto:andrea.perez@asesorescasillas.com">andrea.perez@asesorescasillas.com</a>
+        <a href="https://www.instagram.com/andr.eapgc1/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/profile.php?id=61597274436655" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="privacidad.html">Aviso de Privacidad</a>
+        <a href="https://grupocasillas.mx/desarrollos" target="_blank" rel="noopener">Desarrollos en grupocasillas.mx</a>
+      </div>
+    </div>
+    <p class="legal">Sitio personal de Andrea Perez Vergara, asesora inmobiliaria de Grupo Casillas. La información de los desarrollos proviene del material comercial de Grupo Casillas. Imágenes ilustrativas; precios, disponibilidad, superficies y fechas de entrega sujetos a cambio sin previo aviso. © <span id="y"></span></p>
+  </div>
+</footer>
+
+<a class="fab" data-wa="Hola Andrea, vi tu página y quiero información." href="#" aria-label="Escribir por WhatsApp"><svg style="color:#fff"><use href="#wa"/></svg></a>
+<div class="mbar">
+  <a class="btn btn-ghost" href="#desarrollos">Desarrollos</a>
+  <a class="btn btn-wa" data-wa="Hola Andrea, vi tu página y quiero información." href="#"><svg class="ico"><use href="#wa"/></svg>WhatsApp</a>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const WA='523312502519';
+const waUrl=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+const B='https://connect.grupocasillas.mx/archivos/documents/projects/';
+const DEVS=[
+ {id:'alcalde-mil',n:'Alcalde Mil',z:'Centro · Guadalajara',st:'Preventa',tags:['preventa','inversion'],
+  d:'Frente al Parque Agua Azul y a un costado de Plaza Juárez. Vivienda vertical con roof garden, en el corazón de la ciudad.',
+  sp:[['284','deptos'],['Estudio–2','recámaras'],['34 m²','desde']],
+  am:['Roof garden y asadores','Plunge pool','Fire pit','Gimnasio','Coworking','Juegos infantiles'],pdf:B+'6fd9dd40-55d3-455f-9b8c-b0036ebdd25c.pdf'},
+ {id:'avila-y-leon',n:'Ávila & León',z:'Zona Country · Guadalajara',st:'Preventa',tags:['preventa','3rec','inversion'],
+  d:'En Ávila Camacho y Díaz de León, a pasos de la Línea 3 del Tren Ligero. A 10 min del centro de Zapopan y de Guadalajara.',
+  sp:[['211','deptos'],['Estudio–3','recámaras'],['37–114','m²']],
+  am:['Línea 3 a pasos','3 torres','Locales comerciales','Cerca del Country Club'],pdf:B+'7feb9796-55af-4663-a4e9-8ff4b40a8d92.pdf'},
+ {id:'argentina-824',n:'Argentina 824',z:'Col. Moderna · Guadalajara',st:'50% vendido',dark:1,tags:['inversion'],
+  d:'Conjunto de 2 torres en la Moderna, entre Chapultepec y Niños Héroes. Departamentos lock off ideales para rentar.',
+  sp:[['66','deptos'],['1–2','recámaras'],['53 m²','desde']],
+  am:['Lobby doble altura','Concierge','Cowork','Patio central','Ciclopuerto','Terraza'],pdf:B+'6011cb0b-6449-4408-b492-9adf65b847ec.pdf'},
+ {id:'punta-patria',n:'Punta Patria',z:'Col. 5 de Mayo · Guadalajara',st:'Preventa · Entrega mar 2027',tags:['preventa','2027','3rec'],
+  d:'Sobre Av. Patria, con solo 4 departamentos por piso. A 5 min de Lázaro Cárdenas y 8 de Julio, fácil acceso a Periférico Sur.',
+  sp:[['112','deptos'],['3 rec','+ 2 baños'],['4','torres']],
+  am:['Alberca','Gym','Coworking','Ludoteca','Game room','Seguridad 24/7'],pdf:B+'b3c4b6be-0430-46ce-a145-2fcb7d21cfc9.pdf'},
+ {id:'punta-norte',n:'Punta Norte',z:'Lomas de Independencia · Guadalajara',st:'70% vendido',dark:1,tags:['ultimas','3rec'],
+  d:'Comunidad con parque lineal y certificación EDGE de eficiencia. Pocas unidades disponibles.',
+  sp:[['336','deptos'],['2–3','recámaras'],['EDGE','certificado']],
+  am:['Parque lineal','Canchas','Asadores','Zona para perros'],pdf:null},
+ {id:'altos-del-parque',n:'Altos del Parque',z:'Col. Jalisco · Tonalá',st:'Preventa · Entrega ene 2027',tags:['preventa','2027'],
+  d:'Sobre Av. La Barca, a pasos de Av. Malecón. Para dar el siguiente paso sin alejarte de lo que conoces, con ecotecnologías que ahorran.',
+  sp:[['80','deptos'],['2','recámaras'],['56 m²','superficie']],
+  am:['Calentador solar','Acceso controlado','Juegos infantiles','Terraza de eventos'],pdf:B+'9368cf2b-43de-4bbf-8ce5-595ac756060a.pdf'}
+];
+const grid=document.getElementById('grid');
+grid.innerHTML=DEVS.map(x=>`
+<article class="card" data-tags="${x.tags.join(' ')}">
+  <div class="gal">
+    <div class="track">${[1,2,3,4].map(i=>`<img src="img/${x.id}-${i}.jpg" alt="${x.n}, imagen ${i}" loading="lazy">`).join('')}</div>
+    <span class="st ${x.dark?'dark':''}">${x.st}</span>
+    <button class="arr l" aria-label="Anterior">‹</button><button class="arr r" aria-label="Siguiente">›</button>
+    <div class="dots">${[0,1,2,3].map(i=>`<i class="${i?'':'on'}"></i>`).join('')}</div>
+  </div>
+  <div class="cbody">
+    <span class="loc"><svg class="ico" style="width:15px;height:15px"><use href="#pin"/></svg>${x.z}</span>
+    <h3>${x.n}</h3>
+    <p class="d">${x.d}</p>
+    <div class="specs">${x.sp.map(s=>`<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join('')}</div>
+    <div class="am">${x.am.map(a=>`<span>${a}</span>`).join('')}</div>
+    <div class="cacts">
+      <a class="btn btn-wa" href="${waUrl(`Hola Andrea, me interesa ${x.n}. ¿Me compartes precios y disponibilidad?`)}" target="_blank" rel="noopener" data-ev="${x.n}"><svg class="ico"><use href="#wa"/></svg>Precios por WhatsApp</a>
+      ${x.pdf?`<a class="btn btn-ghost" href="${x.pdf}" target="_blank" rel="noopener">Brochure</a>`:`<a class="btn btn-ghost" href="${waUrl(`Hola Andrea, ¿me mandas el brochure de ${x.n}?`)}" target="_blank" rel="noopener">Pedir brochure</a>`}
+      <a class="btn btn-ghost" href="#contacto" data-pick="${x.n}">Dejar mis datos</a>
+    </div>
+  </div>
+</article>`).join('');
+
+// galerías
+grid.querySelectorAll('.gal').forEach(g=>{
+  const t=g.querySelector('.track'),dots=[...g.querySelectorAll('.dots i')];
+  const go=d=>t.scrollBy({left:d*t.clientWidth,behavior:'smooth'});
+  g.querySelector('.l').onclick=()=>go(-1);g.querySelector('.r').onclick=()=>go(1);
+  t.addEventListener('scroll',()=>{const i=Math.round(t.scrollLeft/t.clientWidth);dots.forEach((d,k)=>d.classList.toggle('on',k===i))},{passive:true});
+});
+
+// filtros
+document.getElementById('filters').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
+  const f=b.dataset.f;
+  grid.querySelectorAll('.card').forEach(c=>c.style.display=(f==='all'||c.dataset.tags.includes(f))?'':'none');
+});
+
+// links WhatsApp
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=waUrl(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href*="wa.me"]');
+  if(a&&window.fbq)fbq('track','Contact',{content_name:a.dataset.ev||'general'});
+  const p=e.target.closest('[data-pick]');if(p)document.getElementById('dev').value=p.dataset.pick;
+  const c=e.target.closest('[data-copy]');if(c){navigator.clipboard&&navigator.clipboard.writeText(c.dataset.copy);toast('Correo copiado')}
+});
+
+// buscador
+document.getElementById('finderBtn').onclick=()=>{
+  const v=id=>document.getElementById(id).value;
+  window.open(waUrl(`Hola Andrea, busco un departamento para: ${v('fq1')}. Recámaras: ${v('fq2')}. Pago con: ${v('fq3')}. ¿Qué opciones tienes?`),'_blank');
+  if(window.fbq)fbq('track','Lead',{content_name:'buscador'});
+};
+
+// formulario
+const dev=document.getElementById('dev');DEVS.forEach(x=>dev.add(new Option(x.n)));
+document.getElementById('leadForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  if(!v('nm')||v('tel').replace(/\D/g,'').length<10){toast('Escribe tu nombre y un WhatsApp de 10 dígitos');return}
+  if(!document.getElementById('ok').checked){toast('Acepta el Aviso de Privacidad para continuar');return}
+  const it=document.querySelector('input[name=int]:checked').value;
+  const t=`Hola Andrea, soy ${v('nm')}.\nInterés: ${it}\nDesarrollo: ${v('dev')}\nPago: ${v('cr')}\nWhatsApp: ${v('tel')}${v('em')?`\nCorreo: ${v('em')}`:''}${v('msg')?`\n${v('msg')}`:''}`;
+  if(window.fbq)fbq('track','Lead',{content_name:v('dev')});
+  window.open(waUrl(t),'_blank');
+});
+
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2400)}
+document.getElementById('y').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
